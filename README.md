@@ -108,6 +108,9 @@ To train the restoration models of Denoising. You should check the following com
 - Real image denoising  
 <img src = "https://i.imgur.com/vxt6Vs9.png" width="400">  
 
+- Comparison of model complexity
+<img src = "https://i.imgur.com/Eg0zoWD.png" width="400">  
+
 ## Visual Comparison  
 
 <img src = "https://i.imgur.com/H9CWlll.png" width="800">  
