@@ -1,7 +1,7 @@
 
 # [EUSIPCO 2022] Selective Residual M-Net for Real Image Denoising  
 [![PWC](https://img.shields.io/endpoint.svg?url=https://paperswithcode.com/badge/selective-residual-m-net-for-real-image/image-denoising-on-sidd)](https://paperswithcode.com/sota/image-denoising-on-sidd?p=selective-residual-m-net-for-real-image)  
-This conference has not yet been held, only the preprint paper of arXiv presented below now.  
+
 ## [Chi-Mao Fan](https://github.com/FanChiMao), Tsung-Jung Liu, Kuan-Hsien Liu  
 [![paper](https://img.shields.io/badge/arXiv-Paper-brightgreen)](https://arxiv.org/abs/2203.01645)
 [![official_paper](https://img.shields.io/badge/IEEE-Paper-blue)](https://eurasip.org/Proceedings/Eusipco/Eusipco2022/pdfs/0000469.pdf)
