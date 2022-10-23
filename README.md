@@ -119,7 +119,7 @@ To train the restoration models of Denoising. You should check the following com
 
 
 ## Citation  
-"""
+```
 @inproceedings{fan2022selective,
   title={Selective Residual M-Net for Real Image Denoising},
   author={Fan, Chi-Mao and Liu, Tsung-Jung and Liu, Kuan-Hsien and Chiu, Ching-Hsiang},
@@ -128,7 +128,8 @@ To train the restoration models of Denoising. You should check the following com
   year={2022},
   organization={IEEE}
 }
-"""
+```
+
 ## Contact  
 If you have any question, feel free to contact qaz5517359@gmail.com  
 
