@@ -1,10 +1,10 @@
 
-# [EUSIPCO 2022] Selective Residual M-Net for Real Image Denoising  
+# [EUSIPCO 2022] [Selective Residual M-Net for Real Image Denoising](https://eurasip.org/Proceedings/Eusipco/Eusipco2022/pdfs/0000469.pdf)   
 [![PWC](https://img.shields.io/endpoint.svg?url=https://paperswithcode.com/badge/selective-residual-m-net-for-real-image/image-denoising-on-sidd)](https://paperswithcode.com/sota/image-denoising-on-sidd?p=selective-residual-m-net-for-real-image)  
 
 ## [Chi-Mao Fan](https://github.com/FanChiMao), Tsung-Jung Liu, Kuan-Hsien Liu  
 [![paper](https://img.shields.io/badge/arXiv-Paper-brightgreen)](https://arxiv.org/abs/2203.01645)
-[![official_paper](https://img.shields.io/badge/IEEE-Paper-blue)](https://eurasip.org/Proceedings/Eusipco/Eusipco2022/pdfs/0000469.pdf)
+[![official_paper](https://img.shields.io/badge/IEEE-Paper-blue)](https://ieeexplore.ieee.org/document/9909521)
 [![video](https://img.shields.io/badge/Video-Presentation-F9D371)](https://youtu.be/uju2fSa44h4)
 [![slides](https://img.shields.io/badge/Presentation-Slides-B762C1)](https://docs.google.com/presentation/d/1UCFud_-NsZs6pIxFCtFe3IevMjfifO_Q/edit?usp=sharing&ouid=108348190349543369603&rtpof=true&sd=true)
 [![Hugging Face Spaces](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Spaces-blue)](https://huggingface.co/spaces/52Hz/SRMNet_real_world_denoising)  
